@@ -1,4 +1,4 @@
-The amount of money in the US economy, M1 and M2, every month since 1959, from the Federal Reserve. M2 grew 27% in the year to February 2021, then shrank on a year earlier for 15 months from December 2022, the only year-on-year falls since 1959; it stands at a record $23.5 trillion. Updated monthly.
+US money supply (M2) grew 27% in the year to February 2021, then shrank on a year earlier for 15 months from December 2022, the only such falls since 1959; it stands at a record $23.5 trillion. This dataset gives M1 and M2 every month since 1959, from the Federal Reserve.
 
 ## What stands out
 
