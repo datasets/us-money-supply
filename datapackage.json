@@ -104,7 +104,7 @@
   "views": [
     {
       "name": "growth",
-      "title": "US money supply grew 27% in the year to February 2021, then shrank on a year earlier for the first time since 1959",
+      "title": "US money supply grew 27% in the year to February 2021, then shrank on a year earlier for the first time in more than 60 years",
       "description": "Change in M2 (seasonally adjusted) on a year earlier, percent, monthly since 1960. The 15 months of year-on-year decline from December 2022 to February 2024 are the only ones in the series. Federal Reserve H.6.",
       "resources": [
         "money"
