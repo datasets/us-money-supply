@@ -1,7 +1,7 @@
 {
   "name": "us-money-supply",
   "title": "US money supply (M1 and M2)",
-  "description": "US money supply (M2) grew 27% in the year to February 2021, then shrank on a year earlier for 15 months from December 2022, the only such falls since 1959; it stands at a record $23.5 trillion. M1 and M2 every month since 1959, from the Federal Reserve.",
+  "description": "US money supply (M2) grew 27% in the year to February 2021, then shrank on a year earlier for 15 months from December 2022, the only such falls since 1959; it stands at a record $23.6 trillion. M1 and M2 every month since 1959, from the Federal Reserve.",
   "keywords": [
     "m2 money supply",
     "money supply us",
@@ -104,7 +104,7 @@
   "views": [
     {
       "name": "growth",
-      "title": "US money supply grew 27% in a year in 2021, then shrank on a year earlier for the first time since 1959",
+      "title": "US money supply grew 27% in the year to February 2021, then shrank on a year earlier for the first time since 1959",
       "description": "Change in M2 (seasonally adjusted) on a year earlier, percent, monthly since 1960. The 15 months of year-on-year decline from December 2022 to February 2024 are the only ones in the series. Federal Reserve H.6.",
       "resources": [
         "money"
