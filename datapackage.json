@@ -20,7 +20,7 @@
   "sources": [
     {
       "title": "Federal Reserve Board, H.6 Money Stock Measures, Data Download Program",
-      "path": "https://www.federalreserve.gov/datadownload/Output.aspx?rel=H6&filetype=zip"
+      "path": "https://www.federalreserve.gov/releases/h6/data/FRB_h6_xml.zip"
     },
     {
       "title": "Federal Reserve Board, H.6 release",

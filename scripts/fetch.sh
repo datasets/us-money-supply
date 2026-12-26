@@ -5,4 +5,4 @@ set -eu
 cd "$(dirname "$0")/.."
 mkdir -p archive/raw
 curl -sSfL -A "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)" \
-  -o archive/raw/h6.zip "https://www.federalreserve.gov/datadownload/Output.aspx?rel=H6&filetype=zip"
+  -o archive/raw/h6.zip "https://www.federalreserve.gov/releases/h6/data/FRB_h6_xml.zip"

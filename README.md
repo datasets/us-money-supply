@@ -20,7 +20,7 @@ One row per month from January 1959 (815 months): M1, M2 and currency held by th
 
 ## Source and licence
 
-Source: Board of Governors of the Federal Reserve System, H.6 Money Stock Measures, from the Data Download Program (https://www.federalreserve.gov/datadownload/), downloaded 23 December 2026.
+Source: Board of Governors of the Federal Reserve System, H.6 Money Stock Measures, from the XML file on its [H.6 release page](https://www.federalreserve.gov/releases/h6/current/), downloaded 23 December 2026.
 
 Licence: public domain, a work of the US federal government. Please credit the Federal Reserve Board.
 
